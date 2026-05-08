@@ -1,0 +1,156 @@
+:root{
+    font-size: 62.5%;
+    --Blue-100: hsl(225, 100%, 94%);
+    --Blue-700: hsl(245, 75%, 52%);
+    --Blue-50: hsl(225, 100%, 98%);
+    --Gray-600: hsl(224, 23%, 55%);
+    --Blue-950: hsl(223, 47%, 23%);
+}
+
+*, *::before, *::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Red Hat Display", sans-serif;
+    background: var(--Blue-100);
+    background-image: url(images/pattern-background-desktop.svg);
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: contain;
+}
+
+p{
+    font-size: 1.5rem;
+}
+
+.hero{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.summary-card{
+    width: min(90%, 42rem);
+    background-color: var(--Blue-50);
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.card-image img{
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.card-summary{
+    padding: 4rem;
+}
+
+.summary{
+    text-align: center;
+}
+
+.title{
+    font-size: 2rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    color: var(--Blue-950);
+}
+
+.description{
+    line-height: 1.5;
+    margin-bottom: 2rem;
+    color: var(--Gray-600);
+    font-weight: 700;
+}
+
+.plans{
+    background: hsl(225, 100%, 96%);
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 2rem;
+    margin-bottom: 4rem;
+}
+
+.sub-plans{
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    font-size: 1.3rem;
+    font-weight: 900;
+    letter-spacing: 0.02em;
+}
+
+.sub-plans img{
+    width: 40px;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.sub-plans span{
+    display: block;
+}
+
+.sub-plans span:first-of-type{
+    margin-bottom: 0.5rem;
+}
+
+.faded{
+    color: var(--Gray-600);
+}
+
+.switch-plans {
+    font-size: 1.2rem;
+    font-weight: 900;
+    letter-spacing: 0.02em;
+}
+
+.switch-plans:hover{
+    color: var(--Blue-700);
+    text-decoration: none;
+}
+
+.cta-link{
+    display: block;
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: 900;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+.cta a:nth-child(1){
+    background-color: blue;
+    color: var(--Blue-50);
+    margin-bottom: 1rem;
+    box-shadow: 0 15px 40px hsl(245, 75%, 89%);
+}
+
+.cta a:nth-child(1):hover{
+    background-color: var(--Blue-700);
+}
+
+.cta a:nth-child(2){
+    color: var(--Gray-600);
+}
+
+footer{
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--Gray-600);
+    color: white;
+    font-size: 1.6rem;
+}
+
+
+
